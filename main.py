@@ -1,4 +1,4 @@
-
+print("Welcome to Student Management System")
 print("===== STUDENT MARKS MANAGEMENT =====")
 
 name = input("Enter Student Name: ")
@@ -19,3 +19,11 @@ if mark1 >= 35 and mark2 >= 35 and mark3 >= 35:
     print("Result: PASS")
 else:
     print("Result: FAIL")
+if average >= 90:
+    print("Grade: A")
+elif average >= 75:
+    print("Grade: B")
+elif average >= 50:
+    print("Grade: C")
+else:
+    print("Grade: D")
